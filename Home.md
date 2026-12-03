@@ -74,6 +74,6 @@ A logo do Karter combina a letra **K** com linhas de velocidade e uma estrada (a
 ## Navegação
 
 - [Requisitos](Requisitos)
-- [Gestão do Projeto](Gestao-do-Projeto)
-- [Análise e Projeto do Software](Analise-e-Projeto)
+- [Gestão do Projeto](Gestao‐do‐Projeto)
+- [Análise e Projeto do Software](Analise‐e‐Projeto)
 - [Conclusão](Conclusao)
